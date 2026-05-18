@@ -1,0 +1,18 @@
+node_modules
+dist
+.env
+.DS_Store
+coverage
+*.log
+
+# Keep generated-data folders in git, but not their local contents.
+scripts/inputs/*
+!scripts/inputs/.gitkeep
+scripts/outputs/*
+!scripts/outputs/.gitkeep
+scripts/generate/*
+!scripts/generate/.gitkeep
+scripts/logs/*
+!scripts/logs/.gitkeep
+scripts/state/*
+!scripts/state/.gitkeep
